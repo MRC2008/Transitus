@@ -1,6 +1,6 @@
 # Transitus
 
-**Transitus** is an experimental Python prototype for searching for low-$\Delta v$, two-impulse transfers between two bound Keplerian orbits in three-dimensional space.
+**Transitus** is an experimental Python prototype for searching for low-delta-v, two-impulse transfers between two bound Keplerian orbits in three-dimensional space.
 
 The programme uses a genetic algorithm (GA) to search over candidate transfer geometries. Each candidate describes a transfer orbit through four parameters, and its feasibility is assessed by reconstructing the corresponding Keplerian conic and checking whether it reaches the selected point on the target orbit.
 
